@@ -13,7 +13,6 @@ export default defineConfig({
         manualChunks: {
           'vendor-react': ['react', 'react-dom'],
           'vendor-icons': ['react-icons'],
-          'vendor-cloudinary': ['@cloudinary/react', '@cloudinary/url-gen'],
         },
       },
     },

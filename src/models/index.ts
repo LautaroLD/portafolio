@@ -1,10 +1,12 @@
+export type ProjectType = 'simulation' | 'personal';
+
 export interface Project {
   name: string;
-  url: string;
-  repository: string;
-  showcase_url?: string;
+  type: ProjectType;
+  period: string;
+  role: string;
   info: string;
-  mobile: boolean;
-  img: string;
   technologies: string[];
+  url?: string;
+  showcase_url?: string;
 }

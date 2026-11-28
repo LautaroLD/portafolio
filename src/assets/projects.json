@@ -1,11 +1,11 @@
 [
   {
     "name": "Veenzo",
+    "type": "personal",
+    "period": "Dic 2025 – actualidad",
+    "role": "Full Stack",
     "url": "https://www.veenzo.app/",
-    "repository": "https://github.com/LautaroLD/organizador-360",
-    "info": "Plataforma web de gestión colaborativa de proyectos. Integra chat en tiempo real mediante Supabase Realtime, sincronización con Google Calendar, sistema de roles para gestión de equipos, notificaciones push y base de conocimiento para centralizar recursos. Incluye sistema de invitaciones y ofrece temas claro/oscuro.",
-    "img": "projects/organizador",
-    "mobile": false,
+    "info": "Plataforma de gestión colaborativa de proyectos. Centraliza el trabajo del equipo con chat en tiempo real (Supabase Realtime), sincronización con Google Calendar, roles y permisos, invitaciones, notificaciones push y una base de conocimiento compartida.",
     "technologies": [
       "Next.js",
       "TypeScript",
@@ -16,13 +16,62 @@
     ]
   },
   {
+    "name": "TalentBridge",
+    "type": "simulation",
+    "period": "Abr – May 2026",
+    "role": "Full Stack",
+    "showcase_url": "https://www.nocountry.tech/showcase/simulacion-laboral-abril-2026/equipo-03-web-app-development",
+    "info": "Plataforma de upskilling y empleabilidad para profesionales de más de 45 años, creada junto a una comunidad de RR. HH. Diagnostica habilidades con IA, propone una ruta de formación personalizada y conecta a cada perfil con empresas que buscan talento senior.",
+    "technologies": [
+      "Next.js",
+      "NestJS",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "Gemini API"
+    ]
+  },
+  {
+    "name": "Testimonial CMS",
+    "type": "simulation",
+    "period": "Mar – Abr 2026",
+    "role": "Full Stack",
+    "showcase_url": "https://www.nocountry.tech/showcase/simulacion-laboral-marzo-2026/equipo-14-web-app-development",
+    "info": "CMS multi-tenant para instituciones EdTech que necesitan mostrar su impacto con historias reales. Recopila testimonios en texto, imagen y video, los modera con un flujo de aprobación por roles y los expone mediante una API documentada para integrarlos en otros sitios.",
+    "technologies": [
+      "Next.js",
+      "NestJS",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+      "Jest"
+    ]
+  },
+  {
+    "name": "GardenAds",
+    "type": "simulation",
+    "period": "Ene – Mar 2026",
+    "role": "Frontend",
+    "showcase_url": "https://www.nocountry.tech/showcase/simulacion-laboral-febrero-2026/equipo-03-web-app-development",
+    "info": "Plataforma que conecta las campañas de marketing con los ingresos reales de un ecommerce. Cruza los eventos de los píxeles de Meta y Google con los pagos confirmados en Stripe para que el equipo de growth decida su inversión publicitaria con datos confiables.",
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "SQLite",
+      "Docker",
+      "GitHub Actions"
+    ]
+  },
+  {
     "name": "Sayso",
-    "url": "https://cms-testimonials.vercel.app",
-    "repository": "https://github.com/s11-25-equipo-48-WebApp/frontend",
-    "showcase_url": "https://nocountry.tech/simulacion-laboral-noviembre-2025/cmhpt18up00d5k001ea05vsrz",
-    "info": "Plataforma de gestión de testimonios que permite a organizaciones centralizar la recepción, revisión y publicación de testimonios de usuarios. Ofrece un panel administrativo con métricas de aprobación, categorías, biblioteca multimedia y control de permisos para editores, brindando una experiencia clara y organizada para administrar contenido generado por clientes o colaboradores.",
-    "img": "projects/sayso",
-    "mobile": false,
+    "type": "simulation",
+    "period": "Nov – Dic 2025",
+    "role": "Frontend",
+    "showcase_url": "https://www.nocountry.tech/showcase/simulacion-laboral-noviembre-2025/equipo-48-webapp",
+    "info": "Gestor de testimonios para organizaciones. Permite recibir, revisar y publicar testimonios desde un panel administrativo con métricas de aprobación, categorías, biblioteca multimedia y permisos por editor.",
     "technologies": [
       "Next.js",
       "TypeScript",
@@ -33,12 +82,11 @@
   },
   {
     "name": "Financia Pyme",
-    "url": "https://financia-pyme.vercel.app/",
-    "repository": "https://github.com/LautaroLD/S1-23-CreditosPYMES",
-    "showcase_url": "https://nocountry.tech/simulacion-laboral-septiembre-2025/cmg463mmi00jtm701vlz1okz2",
-    "info": "FinanciaPYME es una plataforma digital diseñada para la gestión integral de créditos para pequeñas y medianas empresas (PyMEs). Su objetivo es ofrecer a los usuarios una experiencia clara, segura y organizada para administrar préstamos, pagos y documentos relacionados con el financiamiento empresarial.",
-    "img": "projects/financiapyme",
-    "mobile": false,
+    "type": "simulation",
+    "period": "Sept – Nov 2025",
+    "role": "Frontend",
+    "showcase_url": "https://www.nocountry.tech/showcase/simulacion-laboral-septiembre-2025/equipo-23-webapp",
+    "info": "Onboarding digital de créditos para pequeñas y medianas empresas. Reduce la burocracia del pedido de financiamiento: la PyME carga y valida su información en línea y gestiona préstamos, pagos y documentación desde un mismo lugar.",
     "technologies": [
       "Next.js",
       "TypeScript",
@@ -49,11 +97,11 @@
   },
   {
     "name": "Redactiva",
+    "type": "personal",
+    "period": "2025",
+    "role": "Full Stack",
     "url": "https://redactiva.vercel.app/",
-    "repository": "https://github.com/LautaroLD/foro",
-    "info": "Plataforma intuitiva para la creación, exploración y gestión de contenido. Ofrece herramientas avanzadas para publicar ideas, debates, consultas, descubrir tendencias y personalizar la experiencia del usuario dentro de una comunidad activa de escritores y lectores.",
-    "img": "projects/redactiva",
-    "mobile": false,
+    "info": "Comunidad para escritores y lectores donde publicar ideas, abrir debates y hacer consultas. Incluye exploración de tendencias y personalización de la experiencia de cada usuario.",
     "technologies": [
       "Next.js",
       "TypeScript",

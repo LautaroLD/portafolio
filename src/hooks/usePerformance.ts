@@ -4,7 +4,6 @@ export function usePreloadCriticalAssets() {
   useEffect(() => {
     // Preconnect to critical origins
     const criticalOrigins = [
-      'https://res.cloudinary.com',
       'https://fonts.googleapis.com',
       'https://fonts.gstatic.com',
     ]

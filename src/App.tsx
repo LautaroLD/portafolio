@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react'
 import LoadingSpinner from './components/LoadingSpinner'
+import Logo from './components/Logo'
 import ScrollToTop from './components/ScrollToTop'
 import ThemeToggle from './components/ThemeToggle'
 import { ToastContainer } from 'react-toastify'
@@ -28,6 +29,7 @@ function App() {
         </main>
         <ToastContainer autoClose={2000} theme={theme} />
       </Suspense>
+      <Logo />
       <ScrollToTop />
       <ThemeToggle />
     </>
